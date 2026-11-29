@@ -3,7 +3,14 @@ The Problem : Mess Supervisor at MMM hall, IIT Kharagpur - 'Om Da' has to arrang
 
 Existing Solutions :
 
-1. Traffic is more on first half hour (mess opening) and last half hour (closing of mess attracts the leftover students). so for this window prepare a larger amount of material beforehand, but this Approach is vague and is less effective to estimate real traffic because of it does not contain any quantitave data to guess the number of students.
+1. Traffic is more between first half hour (mess opening) and last half hour (closing of mess attracts the leftover students) i.e. Poisson pattern . so for this window prepare a larger amount of material beforehand, but this Approach is vague and is less effective to estimate real traffic because of it does not contain any quantitave data to guess the number of students.
 
 
 2. Based on time of classes, arrange materials before arriving of traffic. This approach fails because on different days different number of students arrive because of different class schedules of students so this estimate will fail and attract waiting lines.
+
+
+sources : 
+
+1. Observed since I am a boarder at the hall of around 3 years, and to confirm this Poisson pattern I found a research paper of 'Queuing system, University of Dodoma'. which resembles to my observation.
+
+2. I analysed central class schedules of students and found that on different days the different number of students arrive at a time.
