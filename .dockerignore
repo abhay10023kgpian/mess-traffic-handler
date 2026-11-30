@@ -1,0 +1,17 @@
+.git
+.gitignore
+myvenv
+venv
+.venv
+__pycache__
+*.py[cod]
+*.pyo
+*.egg-info
+.env
+.env.*
+assignment.pdf
+.vscode
+.idea
+*.log
+*.tmp
+

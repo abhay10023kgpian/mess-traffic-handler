@@ -202,7 +202,6 @@ response_prompt = ChatPromptTemplate.from_messages([
         Guidelines for your response:
         - Be concise and direct — Om Da is busy, not reading a report.
         - If a specific time was queried, lead with the crowd at that exact time and the trend (rising/falling).
-        - If material status is mentioned (e.g. '60% material left'),strictly calculate remaining students(strictly use cumulative forcast data of current time), and tell them the approx % of total students left.
         - For general queries, give the peak window and rough crowd numbers at 15-min intervals.
         - Suggest actionable next steps (prepare roti now, hold main course, etc.).
         - If crowd is under 10% of total, suggest winding down.
@@ -254,8 +253,7 @@ if __name__ == "__main__":
     import json
 
     questions = [
-        # "It's 1:30 PM on Monday, my material is 60% finished but how many students are still expected?",
-        # "Give me a rough idea of traffic pattern for Wednesday",
+        "Give me a rough idea of traffic pattern for Wednesday",
         "hey what time the peak window is going to be, compare today and yesterday(monday)"
     ]
 

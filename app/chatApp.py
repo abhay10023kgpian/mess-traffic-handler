@@ -3,7 +3,7 @@ from app.main import app
 def main():    
     try:
         while(True):
-            question = input("Enter your question (or 'exit' to quit): ")
+            question = input("Enter your question with atleast one day of week (or 'exit' to quit): ")
             if question.lower() == 'exit':
                 break
             

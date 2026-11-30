@@ -5,20 +5,29 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "fireai"
 version = "0.1.0"
-description = "FireAI — NL to SQL traffic analysis tool"
+description = "FireAI — NL to SQL mess traffic forecasting tool"
 requires-python = ">=3.10"
 dependencies = [
-    "sqlalchemy>=2.0",
-    "psycopg2-binary",
+    "langchain",
+    "langchain-core",
+    "langchain-groq",
+    "langchain-openai",
+    "langgraph",
     "fastapi",
     "uvicorn[standard]",
+    "sqlalchemy>=2.0",
+    "psycopg[binary]",
+    "numpy",
+    "scipy",
+    "pydantic",
+    "python-dotenv",
 ]
 
 [project.scripts]
+fireai-chat        = "app.chatApp:main"
 fireai-init-db     = "app.postgres.init_db:init_db"
 fireai-healthcheck = "app.postgres.health_check:health_check"
 
 [tool.setuptools.packages.find]
 where = ["."]
 include = ["app*"]
-
