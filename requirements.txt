@@ -1,0 +1,17 @@
+# LLM
+langchain-groq
+langchain-core
+
+# Web framework
+fastapi
+uvicorn[standard]
+
+# Database
+sqlalchemy>=2.0
+psycopg[binary]
+
+# Environment
+python-dotenv
+langchain
+langchain_core
+langchain_groq

@@ -1,1 +1,32 @@
+## Secrets & local config
+.env
 assignment.pdf
+
+## Virtual environment
+myvenv/
+/myvenv
+
+## Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+
+## Package build artifacts
+*.egg-info/
+dist/
+build/
+*.egg
+
+## pyproject editable install finder
+__editable__*.pth
+
+## OS & editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+## Logs & temp
+*.log
+*.tmp
