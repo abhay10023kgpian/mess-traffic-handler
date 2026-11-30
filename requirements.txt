@@ -10,8 +10,15 @@ uvicorn[standard]
 sqlalchemy>=2.0
 psycopg[binary]
 
+# Forecast model
+numpy
+scipy
+
 # Environment
 python-dotenv
 langchain
 langchain_core
 langchain_groq
+langchain_openai
+
+langgraph

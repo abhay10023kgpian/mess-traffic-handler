@@ -17,20 +17,21 @@ query_generation_prompt = ChatPromptTemplate.from_messages(
         SystemMessagePromptTemplate.from_template(
             """You are a helpful assistant that generates ONLY SELECT SQL queries for a mess traffic database.
             NEVER generate DELETE, UPDATE, INSERT, DROP, ALTER or any write operation.
-            If a write operation is requested, return exactly: SELECT 1;
+            If a unallowed operation is requested, return exactly: SELECT 1;
 
             The only table available is "timetable" with these columns:
                 id          SERIAL PRIMARY KEY,
                 day         VARCHAR(20)   -- e.g. 'Monday', 'Tuesday' ... 'Friday'
-                ends_12pm   INTEGER       -- students who finish lunch by 12 PM
-                ends_1pm    INTEGER       -- students who finish lunch by 1 PM
-                starts_2pm  INTEGER       -- students who start lunch at 2 PM
-                rest        INTEGER       -- remaining students
-                total       INTEGER       -- total students that day
+                ends_12pm   INT      -- finish by 12 PM
+                ends_1pm    INT       -- finsih by 1 PM
+                starts_2pm  INT      -- start at 2 PM
+                rest        INT    -- remaining 
+                total       INT    -- total that day
 
             Rules:
+            - never fetch individual columns
             - Always wrap table name in double quotes: "timetable"
-            - Fetch top 5 rows unless the user specifies otherwise
+            - Fetch top 2 rows unless the user specifies otherwise
             - Return ONLY the raw SQL query — no markdown, no explanation, no comments
             - Ensure the query is syntactically valid PostgreSQL
             """
@@ -80,5 +81,6 @@ def debug_sql_query():
         print(row)
 
 if __name__ == "__main__":
-    debug_sql_query()
-    # print(execute_sql_query("select * from timetable;"))
+    # debug_sql_query()
+    # print(get_llm().invoke("hi"))
+    print(execute_sql_query("select * from timetable;"))

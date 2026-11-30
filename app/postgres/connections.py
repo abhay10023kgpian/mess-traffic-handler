@@ -26,7 +26,7 @@ LLM_DATABASE_URL = os.getenv(
 
 LLMEngine = create_engine(
     LLM_DATABASE_URL,
-    echo=True,
+    echo=False,
 )
 
 LLMSession = sessionmaker(bind=LLMEngine, autocommit=False, autoflush=False)
